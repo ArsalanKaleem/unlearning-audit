@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Compared to What? Calibrating Machine-Unlearning Diagnostics with Present, Absent and Suppressed Anchors"
+authors:
+  - family-names: Kaleem
+    given-names: Arsalan
+    orcid: "https://orcid.org/0009-0002-9054-6965"
+    affiliation: "The Shaikh Ayaz University, Shikarpur, Pakistan"
+repository-code: "https://github.com/ArsalanKaleem/unlearning-audit"
+date-released: "2026-11-22"
+preferred-citation:
+  type: article
+  title: "Compared to What? Calibrating Machine-Unlearning Diagnostics with Present, Absent and Suppressed Anchors"
+  authors:
+    - family-names: Kaleem
+      given-names: Arsalan
+      orcid: "https://orcid.org/0009-0002-9054-6965"
+  year: 2026
+  journal: "arXiv preprint"
+  doi: "10.48550/arXiv.2611.29285"
+  url: "https://arxiv.org/abs/2611.29285"
